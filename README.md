@@ -1,6 +1,6 @@
-# enterprise-cybersecurity-masters-portfolio
+# Master-of-Science-Cybersecurity-Portfolio
 
-Enterprise Cybersecurity Graduate Portfolio
+Master of Science Cybersecurity Portfolio
 
 Bradley Jason Adams
 
